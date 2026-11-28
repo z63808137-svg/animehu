@@ -1,1 +1,1 @@
-# animehu
+# animehub
